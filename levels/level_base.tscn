@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="TileSet" path="res://levels/tilesets/iso_floor.tres" id="1_floor"]
+[ext_resource type="TileSet" path="res://levels/tilesets/iso_walls.tres" id="2_walls"]
+[ext_resource type="Script" path="res://levels/level.gd" id="3_level"]
+[ext_resource type="Script" uid="uid://bx2e6hfsgk7a" path="res://core/vis_manager.gd" id="4_vis"]
+
+[node name="LevelBase" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("3_level")
+
+[node name="Floor" type="TileMapLayer" parent="." groups=["map"]]
+z_index = -1
+texture_filter = 3
+tile_set = ExtResource("1_floor")
+
+[node name="Walls" type="TileMapLayer" parent="." groups=["map"]]
+y_sort_enabled = true
+texture_filter = 3
+tile_set = ExtResource("2_walls")
+
+[node name="WallsTop" type="TileMapLayer" parent="." groups=["map"]]
+position = Vector2(0, -32)
+y_sort_enabled = true
+y_sort_origin = 32
+texture_filter = 3
+tile_set = ExtResource("2_walls")
+collision_enabled = false
+
+[node name="VisManager" type="Node" parent="."]
+script = ExtResource("4_vis")

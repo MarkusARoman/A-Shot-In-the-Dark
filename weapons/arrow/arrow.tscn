@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://u8fn0okoxq8x"]
+
+[ext_resource type="Script" uid="uid://c7bnmxyqhrydi" path="res://weapons/arrow/arrow.gd" id="1_rxnw3"]
+[ext_resource type="Texture2D" uid="uid://4k0gg667nkie" path="res://weapons/arrow/arrow.png" id="2_ssh6d"]
+
+[node name="Arrow" type="Node2D" unique_id=4723804]
+script = ExtResource("1_rxnw3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2085104581]
+texture_filter = 3
+rotation = 0.7700959
+scale = Vector2(0.7662219, 0.7483075)
+texture = ExtResource("2_ssh6d")

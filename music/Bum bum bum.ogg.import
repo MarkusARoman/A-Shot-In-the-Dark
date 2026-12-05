@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bjcwb0lyrex5o"
+path="res://.godot/imported/Bum bum bum.ogg-442368d3f3465320bb830182962694cc.oggvorbisstr"
+
+[deps]
+
+source_file="res://music/Bum bum bum.ogg"
+dest_files=["res://.godot/imported/Bum bum bum.ogg-442368d3f3465320bb830182962694cc.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

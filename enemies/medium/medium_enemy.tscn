@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ckegut23mwo5u"]
+
+[ext_resource type="PackedScene" uid="uid://cc1oqaikefux4" path="res://enemies/base enemy/Enemy.tscn" id="1_pxx03"]
+[ext_resource type="Texture2D" uid="uid://cg3h0atkhv48d" path="res://enemies/medium/enemie_medium.png" id="2_nvn4j"]
+
+[node name="MediumEnemy" unique_id=2106068958 instance=ExtResource("1_pxx03")]
+MAX_HEALTH = 2
+
+[node name="Sprite2D" parent="." index="0" unique_id=2086039684]
+position = Vector2(2, -23)
+texture = ExtResource("2_nvn4j")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1738968780]
+position = Vector2(1, -21.000002)
+scale = Vector2(1.6109935, 2.0864303)

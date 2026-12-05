@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bfn37dp2kcusc"]
+
+[ext_resource type="Script" uid="uid://dsetvnlfw2vgd" path="res://player/player.gd" id="1_g1dw6"]
+[ext_resource type="PackedScene" uid="uid://iq42umw0s481" path="res://player_skeleton/satyr.tscn" id="2_satyr"]
+[ext_resource type="Script" uid="uid://bsobu10v0jkwm" path="res://core/camera.gd" id="3_cam"]
+[ext_resource type="PackedScene" uid="uid://dujxb7eywvs8e" path="res://weapons/bow/bow.tscn" id="4_bow"]
+[ext_resource type="Script" uid="uid://vcdhh37xr0ai" path="res://core/vision.gd" id="5_vision"]
+[ext_resource type="AudioStream" uid="uid://gmp2lvo0vhit" path="res://sound_fx/walk_grass.wav" id="6_grass"]
+[ext_resource type="AudioStream" uid="uid://dl6kc42vjc7ck" path="res://sound_fx/walk_dirt.wav" id="7_dirt"]
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_feet"]
+points = PackedVector2Array(10, 0, 8.66, 2.5, 5, 4.33, 0, 5, -5, 4.33, -8.66, 2.5, -10, 0, -8.66, -2.5, -5, -4.33, 0, -5, 5, -4.33, 8.66, -2.5)
+
+[node name="Player" type="CharacterBody2D" unique_id=1887929077]
+collision_mask = 18
+motion_mode = 1
+script = ExtResource("1_g1dw6")
+
+[node name="Satyr" parent="." unique_id=565775117 instance=ExtResource("2_satyr")]
+
+[node name="Walk Collision" type="CollisionShape2D" parent="." unique_id=951690625]
+shape = SubResource("ConvexPolygonShape2D_feet")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=432674463]
+position_smoothing_enabled = true
+script = ExtResource("3_cam")
+
+[node name="Bow" parent="." unique_id=812359491 instance=ExtResource("4_bow")]
+
+[node name="Vision" type="Node2D" parent="." unique_id=1355729269]
+script = ExtResource("5_vision")
+
+[node name="StepsGrass" type="AudioStreamPlayer" parent="." unique_id=1203948811]
+stream = ExtResource("6_grass")
+volume_db = 9.0
+
+[node name="StepsDirt" type="AudioStreamPlayer" parent="." unique_id=1662034170]
+stream = ExtResource("7_dirt")
+volume_db = -6.0

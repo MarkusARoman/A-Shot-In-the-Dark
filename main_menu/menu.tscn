@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cqeii3562tbyn"]
+
+[ext_resource type="Script" uid="uid://f1bdxqkbxlll" path="res://main_menu/menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://dxrrcrxvsp3ix" path="res://main_menu/main_menu.png" id="2_hfbip"]
+
+[node name="menu" type="Node2D" unique_id=1838510073]
+script = ExtResource("1_menu")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1181271765]
+texture_filter = 3
+texture = ExtResource("2_hfbip")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=491745147]
+zoom = Vector2(2, 2)

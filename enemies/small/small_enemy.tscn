@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d1yu5qqg7b6oa"]
+
+[ext_resource type="PackedScene" uid="uid://cc1oqaikefux4" path="res://enemies/base enemy/Enemy.tscn" id="1_5rbv0"]
+[ext_resource type="Texture2D" uid="uid://d33mkyq6e8nn3" path="res://enemies/small/enemie_small.png" id="2_r4381"]
+
+[node name="SmallEnemy" unique_id=2106068958 instance=ExtResource("1_5rbv0")]
+
+[node name="Sprite2D" parent="." index="0" unique_id=2086039684]
+position = Vector2(0, -16)
+texture = ExtResource("2_r4381")
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1738968780]
+position = Vector2(1.1920929e-07, -16)
+scale = Vector2(1.2233337, 1.5618503)

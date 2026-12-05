@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cc1oqaikefux4"]
+
+[ext_resource type="Script" uid="uid://cenoqtyit1216" path="res://enemies/base enemy/enemy.gd" id="1_axc4y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_axc4y"]
+
+[node name="Enemy" type="Area2D" unique_id=1393988691]
+texture_filter = 3
+collision_layer = 8
+script = ExtResource("1_axc4y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2086039684]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1738968780]
+shape = SubResource("RectangleShape2D_axc4y")

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dujxb7eywvs8e"]
+
+[ext_resource type="Script" uid="uid://wpapmn5qk21x" path="res://weapons/bow/bow.gd" id="1_xe8hb"]
+[ext_resource type="AudioStream" uid="uid://bry33mwhx2jy8" path="res://sound_fx/bow_shoot.wav" id="2_shoot"]
+
+[node name="bow" type="Node2D" unique_id=1512192484]
+script = ExtResource("1_xe8hb")
+
+[node name="ShootSound" type="AudioStreamPlayer" parent="." unique_id=1742219063]
+stream = ExtResource("2_shoot")
+volume_db = -3.0
